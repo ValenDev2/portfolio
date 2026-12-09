@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tu Nombre · Desarrollador</title>
+  <meta name="description" content="Portafolio de desarrollo de software: backend con Python, FastAPI, Docker y Kubernetes.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e8590c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#inicio" id="brand">Tu Nombre</a>
+    <nav aria-label="Principal">
+      <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+      <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      <button id="lang" class="lang" type="button" aria-label="Cambiar idioma / Change language">EN</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Desarrollador de software</p>
+      <h1 data-i18n="hero.title">Construyo aplicaciones web y las llevo a producción.</h1>
+      <p class="lead" data-i18n="hero.lead">Me enfoco en backend con Python y en todo lo que rodea al código: tests, contenedores, CI y despliegue.</p>
+      <div class="cta">
+        <a class="btn primary" href="#proyectos" data-i18n="hero.cta1">Ver proyectos</a>
+        <a class="btn" href="#contacto" data-i18n="hero.cta2">Contacto</a>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <h2 data-i18n="projects.title">Proyectos</h2>
+      <div id="project-list" class="projects"></div>
+    </section>
+
+    <section id="experiencia">
+      <h2 data-i18n="exp.title">Experiencia y formación</h2>
+      <ul class="timeline">
+        <li>
+          <p class="when"><span class="ph" data-i18n="exp.g.when">[Fechas de la pasantía]</span></p>
+          <h3>Globant</h3>
+          <p data-i18n="exp.g.text"><span class="ph">[Tu puesto y 1-2 líneas de qué hiciste y con qué tecnologías.]</span></p>
+        </li>
+        <li>
+          <p class="when"><span class="ph" data-i18n="exp.u.when">[Años de cursada]</span></p>
+          <h3 data-i18n="exp.u.title">Formación universitaria</h3>
+          <p data-i18n="exp.u.text"><span class="ph">[Carrera y universidad.]</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2 data-i18n="skills.title">Skills</h2>
+      <div class="skills">
+        <div><h3 data-i18n="skills.backend">Backend</h3><p>Python · FastAPI · SQLAlchemy · Pydantic · Alembic · PostgreSQL · JWT</p></div>
+        <div><h3 data-i18n="skills.frontend">Frontend</h3><p>JavaScript · HTML · CSS</p></div>
+        <div><h3 data-i18n="skills.devops">Testing y DevOps</h3><p>pytest · Cypress · Docker · GitHub Actions · Kubernetes · Render</p></div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2 data-i18n="contact.title">Contacto</h2>
+      <p class="lead" data-i18n="contact.lead">¿Querés hablar de una oportunidad o ver el código? Escribime.</p>
+      <ul class="links">
+        <li><a href="https://github.com/ValenDev2">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/TU-USUARIO" class="ph-link">LinkedIn</a></li>
+        <li><a href="mailto:tu@email.com" class="ph-link">tu@email.com</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><span id="year"></span> · <span data-i18n="footer">Sitio estático, sin cookies ni rastreo.</span></footer>
+  <script src="js/projects.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
