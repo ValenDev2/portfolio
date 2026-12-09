@@ -2,9 +2,9 @@
 window.I18N = {
   es: {
     "nav.projects": "Proyectos", "nav.experience": "Experiencia", "nav.skills": "Skills", "nav.contact": "Contacto",
-    "hero.eyebrow": "Desarrollador de software",
-    "hero.title": "Construyo aplicaciones web y las llevo a producción.",
-    "hero.lead": "Me enfoco en backend con Python y en todo lo que rodea al código: tests, contenedores, CI y despliegue.",
+    "hero.eyebrow": "Backend · Python · DevOps",
+    "hero.title": "Desarrollador de software Jr",
+    "hero.lead": "Construyo aplicaciones web y las llevo a producción. Me enfoco en backend con Python y en todo lo que rodea al código: tests, contenedores, CI y despliegue.",
     "hero.cta1": "Ver proyectos", "hero.cta2": "Contacto",
     "projects.title": "Proyectos",
     "project.live": "Ver en vivo", "project.repo": "Código",
@@ -18,18 +18,21 @@ window.I18N = {
       "Migraciones seguras con varias réplicas mediante un candado consultivo de PostgreSQL."
     ],
     "exp.title": "Experiencia y formación",
-    "exp.g.when": "[Fechas de la pasantía]",
-    "exp.g.text": "[Tu puesto y 1-2 líneas de qué hiciste y con qué tecnologías.]",
-    "exp.u.when": "[Años de cursada]", "exp.u.title": "Formación universitaria", "exp.u.text": "[Carrera y universidad.]",
+    "exp.1.when": "Oct 2026 – Dic 2026", "exp.1.title": "Globant",
+    "exp.1.text": "Software Developer Intern (práctica profesional, área Gaming).",
+    "exp.2.when": "Mar 2024 – Mar 2025", "exp.2.title": "EduAnalytica",
+    "exp.2.text": "Automation Engineer y soporte técnico.",
+    "exp.3.when": "Actualmente", "exp.3.title": "Tecnicatura Universitaria en Desarrollo y Producción de Videojuegos",
+    "exp.3.text": "Universidad Tecnológica Nacional (UTN).",
     "skills.title": "Skills", "skills.backend": "Backend", "skills.frontend": "Frontend", "skills.devops": "Testing y DevOps",
     "contact.title": "Contacto", "contact.lead": "¿Querés hablar de una oportunidad o ver el código? Escribime.",
-    "footer": "Sitio estático, sin cookies ni rastreo."
+    "footer": "ValenDev. Todos los derechos reservados."
   },
   en: {
     "nav.projects": "Projects", "nav.experience": "Experience", "nav.skills": "Skills", "nav.contact": "Contact",
-    "hero.eyebrow": "Software developer",
-    "hero.title": "I build web applications and take them to production.",
-    "hero.lead": "I focus on Python backend and everything around the code: tests, containers, CI and deployment.",
+    "hero.eyebrow": "Backend · Python · DevOps",
+    "hero.title": "Junior software developer",
+    "hero.lead": "I build web applications and take them to production. I focus on Python backend and everything around the code: tests, containers, CI and deployment.",
     "hero.cta1": "See projects", "hero.cta2": "Contact",
     "projects.title": "Projects",
     "project.live": "Live demo", "project.repo": "Source code",
@@ -43,11 +46,14 @@ window.I18N = {
       "Multi-replica-safe migrations using a PostgreSQL advisory lock."
     ],
     "exp.title": "Experience and education",
-    "exp.g.when": "[Internship dates]",
-    "exp.g.text": "[Your role and 1-2 lines on what you did and with which technologies.]",
-    "exp.u.when": "[Years of study]", "exp.u.title": "University studies", "exp.u.text": "[Degree and university.]",
+    "exp.1.when": "Oct 2026 – Dec 2026", "exp.1.title": "Globant",
+    "exp.1.text": "Software Developer Intern (professional internship, Gaming area).",
+    "exp.2.when": "Mar 2024 – Mar 2025", "exp.2.title": "EduAnalytica",
+    "exp.2.text": "Automation Engineer and technical support.",
+    "exp.3.when": "Currently studying", "exp.3.title": "University Technical Degree in Video Game Development and Production",
+    "exp.3.text": "National Technological University (UTN).",
     "skills.title": "Skills", "skills.backend": "Backend", "skills.frontend": "Frontend", "skills.devops": "Testing and DevOps",
     "contact.title": "Contact", "contact.lead": "Want to talk about an opportunity or see the code? Get in touch.",
-    "footer": "Static site, no cookies, no tracking."
+    "footer": "ValenDev. All rights reserved."
   }
 };

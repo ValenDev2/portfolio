@@ -1,5 +1,5 @@
 (function () {
-  var NAME = "Tu Nombre"; // <- reemplazá por tu nombre (también en <title> de index.html)
+  var NAME = "Valentin Julian Mardones";
   var lang = "es";
   try { lang = localStorage.getItem("lang") || (navigator.language || "es").slice(0, 2); } catch (e) {}
   if (!window.I18N[lang]) lang = "es";
