@@ -31,7 +31,7 @@ nav a:hover { color: var(--accent); }
 .lang:hover { border-color: var(--accent); color: var(--accent); }
 
 section { padding: 56px 0 8px; }
-h1 { font-size: clamp(2rem, 5.5vw, 3.2rem); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 18px; max-width: 18ch; }
+h1 { font-size: clamp(2rem, 5.5vw, 3.2rem); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 28px; max-width: 18ch; }
 h2 { font-size: 1.5rem; letter-spacing: -.02em; margin: 0 0 24px; }
 h3 { font-size: 1.05rem; margin: 0 0 6px; }
 .hero { padding-top: 88px; padding-bottom: 24px; }
