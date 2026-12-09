@@ -23,7 +23,7 @@ window.I18N = {
     "exp.2.text": "Automation Engineer y soporte técnico.",
     "exp.3.when": "Actualmente", "exp.3.title": "Tecnicatura Universitaria en Desarrollo y Producción de Videojuegos",
     "exp.3.text": "Universidad Tecnológica Nacional (UTN).",
-    "skills.title": "Skills", "skills.backend": "Backend", "skills.frontend": "Frontend", "skills.devops": "Testing y DevOps",
+    "skills.title": "Skills", "skills.backend": "Backend", "skills.frontend": "Frontend", "skills.devops": "Testing y DevOps", "skills.vcs": "Control de versiones",
     "contact.title": "Contacto", "contact.lead": "¿Querés hablar de una oportunidad o ver el código? Escribime.",
     "footer": "ValenDev. Todos los derechos reservados."
   },
@@ -50,7 +50,7 @@ window.I18N = {
     "exp.2.text": "Automation Engineer and technical support.",
     "exp.3.when": "Currently studying", "exp.3.title": "University Technical Degree in Video Game Development and Production",
     "exp.3.text": "National Technological University (UTN).",
-    "skills.title": "Skills", "skills.backend": "Backend", "skills.frontend": "Frontend", "skills.devops": "Testing and DevOps",
+    "skills.title": "Skills", "skills.backend": "Backend", "skills.frontend": "Frontend", "skills.devops": "Testing and DevOps", "skills.vcs": "Version control",
     "contact.title": "Contact", "contact.lead": "Want to talk about an opportunity or see the code? Get in touch.",
     "footer": "ValenDev. All rights reserved."
   }
